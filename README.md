@@ -12,27 +12,28 @@
 
 ## Hi, I'm Aleksandar 👋
 
-I help software teams build test automation they can trust: fast, stable suites that run in CI and catch problems before customers do.
+I help software teams find the problems that matter before their customers do, by testing below the UI: APIs, integrations, data and the pipelines that ship them.
 
 10+ years in quality engineering as a hands-on SDET, Lead QA and Head of QA, most recently building shared test tooling and CI/CD pipelines for engineering teams at a large SaaS company.
 
 **Available for consulting engagements and senior/staff roles.** Based in Novi Sad, Serbia (CET), working remotely with teams in Europe and the US.
 
 ### What I help with
-
-- 🐢 **Slow or flaky E2E suites:** stabilising tests and getting CI feedback back under control
-- 🏗️ **Test framework design:** Playwright + TypeScript setups covering UI and API layers
-- 🔁 **CI/CD test pipelines:** parallelisation, test data, reporting and quality gates
-- 🔀 **Migrations:** moving from Cypress or Selenium to Playwright
-- 🧭 **Test strategy and QA leadership:** for teams where nobody clearly owns quality
+ 
+- 🧭 **Test strategy:** deciding what to test, how deeply and at which layer, based on risk
+- 🔍 **Complex features:** exploring business rules, edge cases and failure paths before release
+- 🔌 **API and integration testing:** checking contracts, auth, error handling and data across services
+- 🚦 **Release confidence:** quality gates, test data and reporting that support a ship decision
+- ⚙️ **Test tooling and automation:** where it saves time or catches what people would miss
+- 🤝 **QA leadership:** for teams where nobody clearly owns quality
 
 ### Start here
-
+ 
 | Project | What it shows |
 |---|---|
+| [🎟️ TestTix](https://github.com/azeljkovic/testtix) · [live demo](https://testtix.dev)<br>![CI](https://github.com/azeljkovic/testtix/actions/workflows/ci.yml/badge.svg?branch=main) | An event ticket shop built as a realistic target for testing: last-seat race conditions, timed seat holds, ticket drops with a waiting room and asynchronous checkout, plus a test API with seeded scenarios and a controllable clock |
 | [⚡ lighty](https://github.com/azeljkovic/lighty) | A typed HTTP testing library for Node.js, published on npm, with unit and integration tests, CI checks, automated publishing and a docs site |
-| [lighty-examples](https://github.com/azeljkovic/lighty-examples) | Practical API test examples using lighty against httpbin: requests, assertions, redirects, auth, error handling |
-| [cypress-vs-playwright](https://github.com/azeljkovic/cypress-vs-playwright) | The same test scenarios written in Cypress and Playwright, both running in GitHub Actions; companion code for my talk *Clash of the Titans: Cypress vs Playwright* |
+| [🧪 lighty-examples](https://github.com/azeljkovic/lighty-examples) | Practical API test examples using lighty against httpbin: requests, assertions, redirects, auth, error handling |
 
 ### Tools I work with
 
